@@ -15,10 +15,10 @@ class _HomeScreenState extends State<HomeScreen> {
 
   // Lista de widgets para las diferentes pantallas
   final List<Widget> _screens = [
-    const Center(child: Text('Bienvenido a RAPPY\n¡Selecciona una opción del menú!')), // Home
-    const perfil_screen(),     // Perfil
-    const pedidos_sceen(),     // Pedidos  
-    const configuracion_screen(), // Configuración
+    const Center(child: Text('Bienvenido a RAPPY\n¡Selecciona una opción del menú!')),
+    const perfil_screen(),     
+    const pedidos_sceen(),       
+    const configuracion_screen(),
   ];
 
   @override
@@ -48,7 +48,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 setState(() {
                   _selectedIndex = 0;
                 });
-                Navigator.pop(context); // Cierra el drawer
+                Navigator.pop(context); 
               },
             ),
             ListTile(
@@ -58,7 +58,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 setState(() {
                   _selectedIndex = 1;
                 });
-                Navigator.pop(context); // Cierra el drawer
+                Navigator.pop(context); 
               },
             ),
             ListTile(
@@ -68,7 +68,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 setState(() {
                   _selectedIndex = 2;
                 });
-                Navigator.pop(context); // Cierra el drawer
+                Navigator.pop(context); 
               },
             ),
             ListTile(
@@ -78,7 +78,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 setState(() {
                   _selectedIndex = 3;
                 });
-                Navigator.pop(context); // Cierra el drawer
+                Navigator.pop(context); 
               },
             ),
           ],
